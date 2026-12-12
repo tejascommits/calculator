@@ -2,6 +2,10 @@
 
 A native Android calculator by [Tejas Londhe](https://github.com/tejascommits). Do everyday arithmetic, reuse past results, and convert units from the same app.
 
+**[Download Calculator v1.0 APK](https://github.com/tejascommits/calculator/releases/download/v1.0/Calculator-v1.0.apk)**
+
+Debug build for Android 8.0 or newer. Sign in to GitHub with access to this private repository to download it.
+
 <p>
   <img src="docs/screenshots/calculator.png" width="260" alt="Calculator showing 1,234.5 plus 6,000 on the keypad screen">
   <img src="docs/screenshots/converter.png" width="260" alt="Unit converter showing all ten categories with color-coded icons">
