@@ -1,0 +1,15 @@
+<resources>
+    <color name="calculator_black">#000000</color>
+    <color name="calculator_orange">#FF9F43</color>
+    <color name="calculator_icon_background">#2F2F30</color>
+    <style name="Theme.Calculator" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/calculator_accent</item>
+        <item name="android:windowBackground">@color/calculator_background</item>
+        <item name="android:statusBarColor">@color/calculator_background</item>
+        <item name="android:navigationBarColor">@color/calculator_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme.Calculator.Launch" parent="Theme.Calculator" />
+</resources>

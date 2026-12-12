@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <application android:name=".CalculatorApplication" android:label="Calculator" android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher" android:theme="@style/Theme.Calculator">
+        <activity android:name=".ConverterActivity" android:label="Unit converter" android:exported="false" />
+        <activity android:name=".ConversionActivity" android:label="Unit converter" android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize" />
+        <activity android:name=".SettingsActivity" android:label="Settings"
+            android:exported="false" />
+        <activity android:name=".HistoryActivity" android:label="History"
+            android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="true"
+            android:theme="@style/Theme.Calculator.Launch">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

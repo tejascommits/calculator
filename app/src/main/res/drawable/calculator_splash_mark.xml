@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <path android:fillColor="@color/calculator_utility_key"
+        android:pathData="M109,98 H129 Q140,98 140,109 V129 Q140,140 129,140 H109 Q98,140 98,129 V109 Q98,98 109,98 Z" />
+    <path android:fillColor="@color/calculator_surface"
+        android:pathData="M159,98 H179 Q190,98 190,109 V129 Q190,140 179,140 H159 Q148,140 148,129 V109 Q148,98 159,98 Z
+            M109,148 H129 Q140,148 140,159 V179 Q140,190 129,190 H109 Q98,190 98,179 V159 Q98,148 109,148 Z" />
+    <path android:fillColor="@color/calculator_orange"
+        android:pathData="M159,148 H179 Q190,148 190,159 V179 Q190,190 179,190 H159 Q148,190 148,179 V159 Q148,148 159,148 Z" />
+    <path android:strokeColor="@color/calculator_text" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M109,119 H129 M119,109 V129 M162,112 L176,126 M176,112 L162,126 M109,169 H129" />
+    <path android:strokeColor="@color/calculator_black" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M159,164 H179 M159,174 H179" />
+</vector>

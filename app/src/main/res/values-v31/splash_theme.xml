@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Calculator.Launch" parent="Theme.Calculator">
+        <item name="android:windowSplashScreenBackground">@color/calculator_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/calculator_splash_mark</item>
+    </style>
+</resources>

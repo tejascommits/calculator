@@ -1,0 +1,19 @@
+<resources>
+    <color name="calculator_background">#FFFFFF</color>
+    <color name="calculator_text">#161616</color>
+    <color name="calculator_secondary_text">#55514E</color>
+    <color name="calculator_expression_text">#686868</color>
+    <color name="calculator_surface">#F0F0F0</color>
+    <color name="calculator_utility_key">#E4E4E4</color>
+    <color name="calculator_operator_key">#FFE8D6</color>
+    <color name="calculator_accent">#9C3900</color>
+    <color name="calculator_touch_ripple">#26000000</color>
+    <color name="converter_background">#F4F4F5</color>
+    <color name="converter_panel">#FFFFFF</color>
+    <color name="converter_divider">#E1E1E4</color>
+    <color name="converter_text">#202024</color>
+    <color name="converter_secondary_text">#5A5A61</color>
+    <color name="converter_blue">#245DAB</color>
+    <color name="converter_teal">#08745A</color>
+    <color name="converter_orange">#9C450C</color>
+</resources>
